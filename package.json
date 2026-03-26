@@ -1,0 +1,16 @@
+{
+  "name": "react-module-federation",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "concurrently -n shell,conv-hist,chat-win -c cyan,green,yellow \"npm run start -w packages/conversation-history\" \"npm run start -w packages/chat-window\" \"npm run start -w packages/shell\"",
+    "build": "npm run build -w packages/conversation-history && npm run build -w packages/chat-window && npm run build -w packages/shell",
+    "install:all": "npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

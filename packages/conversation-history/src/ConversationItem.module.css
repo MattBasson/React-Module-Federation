@@ -1,0 +1,71 @@
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s;
+  color: #a8a8c0;
+}
+
+.item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #d0d0e8;
+}
+
+.item.active {
+  background: rgba(99, 102, 241, 0.18);
+  color: #e0e0f8;
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  opacity: 0.6;
+}
+
+.item.active .icon {
+  opacity: 1;
+  color: #818cf8;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 0.25rem;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.preview {
+  font-size: 0.75rem;
+  opacity: 0.6;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+  min-width: 0;
+}
+
+.time {
+  font-size: 0.6875rem;
+  opacity: 0.45;
+  flex-shrink: 0;
+}
