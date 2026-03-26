@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+*.local
+
+# Module Federation generated type files
+packages/*/@mf-types*
+packages/*/dist/
